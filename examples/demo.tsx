@@ -1,0 +1,3 @@
+import ExpandableScreen, { ExpandableScreenTrigger, ExpandableScreenContent } from "@/components/ui/expandable-screen";
+
+export default function Example() { return <main className="relative grid min-h-screen place-items-center"><ExpandableScreen layoutId="demo"><ExpandableScreenTrigger><button className="rounded-full bg-foreground px-7 py-4 text-background">Expand project</button></ExpandableScreenTrigger><ExpandableScreenContent className="bg-foreground text-background"><div className="grid min-h-full place-content-center p-12"><h2 className="text-4xl font-bold">Expanded workspace</h2><p>Any caller-supplied content can live here.</p></div></ExpandableScreenContent></ExpandableScreen></main>; }

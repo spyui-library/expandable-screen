@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "expandable-screen",
+  "homepage": "https://spyui.online/components/expandable-screen",
+  "items": [
+    {
+      "name": "expandable-screen",
+      "type": "registry:ui",
+      "title": "Expandable Screen",
+      "description": "A shared-layout action that expands into a full-screen content panel.",
+      "dependencies": [
+        "motion@15.0.4",
+        "lucide-react@1.97.0"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/expandable-screen.tsx",
+          "type": "registry:ui",
+          "target": "@ui/expandable-screen.tsx"
+        }
+      ]
+    }
+  ]
+}
